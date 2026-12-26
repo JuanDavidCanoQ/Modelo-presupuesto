@@ -1,0 +1,18 @@
+# Lista blanca: se ignora todo salvo los archivos listados. Un archivo nuevo se agrega aqui a proposito.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/CONFIDENCIALIDAD.md
+!/404.html
+!/index.html
+!/og-image.png
+!/app/
+/app/*
+!/app/index.html
+!/vercel.json
+!/imagenes/
+/imagenes/*
+!/imagenes/app/
+/imagenes/app/*
+!/imagenes/app/*.webp
